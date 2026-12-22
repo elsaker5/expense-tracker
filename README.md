@@ -19,7 +19,7 @@ This is one of my practice projects while I work through front-end development, 
 
 - HTML
 - CSS, written in a style block inside `index.html`
-- Bootstrap 5.3.3, loaded from the CDN for the grid and utility classes
+- Bootstrap 5.3.3 from the CDN, used for the form controls and a few utility classes
 - Vanilla JavaScript, no framework
 - localStorage for saving the expenses
 
