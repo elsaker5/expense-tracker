@@ -37,3 +37,4 @@ git clone https://github.com/elsaker5/expense-tracker.git
 ```
 
 There is no install step, no build step and no server needed.
+This was my third practice project while reviewing javaScript before moving on to React
